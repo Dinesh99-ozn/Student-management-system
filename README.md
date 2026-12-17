@@ -1,23 +1,58 @@
-# Student Management System
+# 🎓 Student Management System
 
-A console-based Python application to manage student records.
+![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Console](https://img.shields.io/badge/Interface-Console-0F2027?style=for-the-badge)
+
+## Overview
+
+A console-based Python application to manage student records. It demonstrates core Python data structures — lists and dictionaries — with a simple menu-driven interface.
 
 ## Features
-- Add, view, update, and delete student information
-- Uses Python lists and dictionaries
-- Console-based interface
 
-## Technologies
-- Python 3
+- ➕ Add student information
+- 👀 View student records
+- ✏️ Update student information
+- 🗑️ Delete student records
+- 🖥️ Console-based interface using Python lists and dictionaries
 
-## How to Run
-1. Install Python 3 on your system.
-2. Download `student_management_system.py`.
-3. Open a terminal or command prompt in the folder containing the file.
-4. Run the command:
+> **Honest status:** a learning project. Records are held in memory while the program runs; there is no database or file persistence yet.
 
+## Tech Stack
 
+- Python 3 (standard library only)
 
+## Getting Started
 
+### Prerequisites
 
-##Update README with project details
+- Python 3 installed
+
+### Setup and Run
+
+```bash
+git clone https://github.com/Dinesh99-ozn/Student-management-system.git
+cd Student-management-system
+python "Student Management System.py"
+```
+
+## Project Structure
+
+```text
+Student Management System.py   Main console application
+```
+
+## Screenshots
+
+> 📸 Console screenshot coming soon.
+
+<!-- Add a screenshot here, for example: ![Console menu](docs/screenshots/console.png) -->
+
+## Future Improvements
+
+- Save records to a file or database (for example SQLite)
+- Search and sort students
+- Input validation and unit tests
+
+## Author
+
+Dinesh Prasad Bhattarai — https://github.com/Dinesh99-ozn
